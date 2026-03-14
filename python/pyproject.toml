@@ -1,0 +1,14 @@
+[project]
+name = "whatsapp-bot"
+version = "1.0.0"
+requires-python = ">=3.11"
+dependencies = [
+    "flask>=3.0.0",
+    "requests>=2.31.0",
+    "asgiref>=3.7.0",
+    "uvicorn>=0.41.0",
+    "python-dotenv>=1.2.2",
+]
+
+[project.scripts]
+start = "run:main"

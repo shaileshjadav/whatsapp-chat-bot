@@ -1,0 +1,16 @@
+pyproject.toml
+app/__init__.py
+app/controllers/chatbot.py
+app/controllers/webhook.py
+app/controllers/whatsapp_manager.py
+app/routes/__init__.py
+app/routes/webhook.py
+app/routes/whatsapp_manager.py
+app/services/llm.py
+app/services/meta.py
+whatsapp_bot.egg-info/PKG-INFO
+whatsapp_bot.egg-info/SOURCES.txt
+whatsapp_bot.egg-info/dependency_links.txt
+whatsapp_bot.egg-info/entry_points.txt
+whatsapp_bot.egg-info/requires.txt
+whatsapp_bot.egg-info/top_level.txt
