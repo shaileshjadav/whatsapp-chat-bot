@@ -10,6 +10,7 @@ copy .env.example .env
 python run.py
 
 # run with hot reload
+## make sure .venv command run
 uvicorn run:app --host 0.0.0.0 --port 3000 --reload
 
 # or (recommended) use the bundled runner

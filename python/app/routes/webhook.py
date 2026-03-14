@@ -27,7 +27,15 @@ async def webhook_receive():
                 phone_number_id = value.get('metadata', {}).get('phone_number_id')
                 messages = value.get('messages', [])
                 for message in messages:
-                    await handle_message(message, phone_number_id)
+                    # Only process text messages (per WhatsApp webhook schema)
+                    if message.get('type') != 'text':
+                        continue
+
+                    await handle_message(
+                        from_number=message.get('from'),
+                        text=message.get('text', {}),
+                        phone_number_id=phone_number_id,
+                    )
 
         return jsonify({'received': True}), 200
     except Exception as e:
