@@ -1,9 +1,13 @@
+import logging
+
 from dotenv import load_dotenv
 load_dotenv()
 
 import os
 from app import create_app
 from asgiref.wsgi import WsgiToAsgi
+
+logging.basicConfig(level=logging.DEBUG, format='%(asctime)s - %(levelname)s - %(name)s - %(message)s')
 
 # Expose an ASGI-compatible app so uvicorn can run it directly (e.g. `uvicorn run:app`).
 app = WsgiToAsgi(create_app())
